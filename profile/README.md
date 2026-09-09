@@ -1,4 +1,4 @@
-<a href="https://www.latenthacks.com/"><img src="https://raw.githubusercontent.com/Latent-Hacks/.github/main/profile/assets/exhibition.svg" width="1200" alt="The Age of Aesthetic Intelligence: Who Am I? A Global Touring Exhibition of Youth-Created Interactive AI Art" /></a>
+<a href="https://www.latenthacks.com/"><img src="https://raw.githubusercontent.com/Latent-Hacks/.github/main/profile/assets/exhibition.svg?fonts=marcellus-montserrat-v2" width="1200" alt="The Age of Aesthetic Intelligence: Who Am I? A Global Touring Exhibition of Youth-Created Interactive AI Art" /></a>
 
 <p align="center">
   <a href="https://www.latenthacks.com/about"><strong>About the project ↗</strong></a> &nbsp; · &nbsp;
